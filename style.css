@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    background-color: rgb(181, 181, 183);
+}
+
+form {
+    margin-top: 20px;
+    padding-top: 20px;
+    margin-left: 25%;
+    margin-right: 10px;
+    padding-bottom: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    border: 5px;
+    background-color: rgb(251, 247, 247);
+    width: 50%;
+}
+
+.myclass {
+    background-color:#cabad2;
+    margin-top: 20px;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+    border: 5px solid rgb(102, 100, 100);
+}
+
+button {
+    background-color:rgb(202, 202, 222);
+    width: 50%;
+}
